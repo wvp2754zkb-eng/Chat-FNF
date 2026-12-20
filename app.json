@@ -1,6 +1,7 @@
+
 {
   "expo": {
-    "name": "chatgbd",
+    "name": "ChatGbd",
     "slug": "chatgbd",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -10,12 +11,17 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.example.chatgbd"
+      "bundleIdentifier": "com.chatgbd.app"
     },
     "android": {
-      "package": "com.example.chatgbd",
+      "package": "com.chatgbd.app",
       "adaptiveIcon": {
         "backgroundColor": "#09090B"
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "316b72b2-b962-457f-a92f-40d4dc3edc42"
       }
     }
   }
