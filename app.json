@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "chatgbd",
+    "slug": "chatgbd",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#09090B"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.chatgbd"
+    },
+    "android": {
+      "package": "com.example.chatgbd",
+      "adaptiveIcon": {
+        "backgroundColor": "#09090B"
+      }
+    }
+  }
+}
